@@ -1,0 +1,30 @@
+# treebird331
+
+I build and run a self-hosted AI server: open large language models, image generation, and the agent and automation tooling around them, all on one headless Linux machine with a hand-swapped GPU (NVIDIA Quadro RTX 8000 48 GB or Intel Arc Pro B70 32 GB).
+
+What I focus on:
+
+- **Speed I can measure.** Every tuning change is an A/B test against a baseline, one change at a time, kept or reverted on the numbers. For example, Qwen3.8-27B on the RTX 8000 went from 20.6 to 68.4 tokens/s decode after tuning, and the Arc B70 serves the same model at about 60 tokens/s with a 131K-token context through vLLM on Intel XPU.
+- **Changes I can undo.** Configuration goes through validated, backed-up steps with automatic rollback. Upgrades take a snapshot first and roll back on their own if a health check fails.
+- **Recipes someone else can follow.** Exact versions, commands, flags, measured results and the gotchas.
+
+## Projects
+
+Being published now:
+
+- **hermes-upgrade**: safe, repeatable upgrades for a self-hosted [Hermes Agent](https://github.com/NousResearch/hermes-agent), with a preflight check, snapshot, local-patch carry, health check and automatic rollback.
+- **local-ai-cookbook**: measured recipes for running open models on a Quadro RTX 8000 and an Arc Pro B70.
+
+## Tools I use
+
+| Area | Tools |
+|---|---|
+| Model serving | llama.cpp (CUDA and SYCL builds), vLLM on Intel XPU, GGUF and GPTQ quantization, speculative decoding, contexts up to 262K tokens |
+| Hardware | NVIDIA Quadro RTX 8000, Intel Arc Pro B70 (oneAPI) |
+| Systems | Ubuntu (headless), systemd services and timers, Docker, Tailscale, NAS backups |
+| Monitoring | Prometheus, Grafana, Tempo, OpenTelemetry |
+| Agents and code | Hermes Agent (Telegram and Discord), Claude Code, Python, Bash, unit tests |
+
+## How these projects are built
+
+I design, direct and test the work on my own hardware. Much of the code is written by AI coding agents, mainly Claude Code, working from my specifications, and it is reviewed and tested before it ships.
