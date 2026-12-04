@@ -10,10 +10,8 @@ What I focus on:
 
 ## Projects
 
-Being published now:
-
-- **hermes-upgrade**: safe, repeatable upgrades for a self-hosted [Hermes Agent](https://github.com/NousResearch/hermes-agent), with a preflight check, snapshot, local-patch carry, health check and automatic rollback.
-- **local-ai-cookbook**: measured recipes for running open models on a Quadro RTX 8000 and an Arc Pro B70.
+- **[hermes-upgrade](https://github.com/treebird331/hermes-upgrade)**: safe, repeatable upgrades for a self-hosted [Hermes Agent](https://github.com/NousResearch/hermes-agent), with a preflight check, snapshot, local-patch carry, health check and automatic rollback.
+- **[local-ai-cookbook](https://github.com/treebird331/local-ai-cookbook)**: ten measured recipes for running open LLM, image and video models on a Quadro RTX 8000 and an Arc Pro B70, with pinned versions, exact commands and dated results.
 
 ## Tools I use
 
