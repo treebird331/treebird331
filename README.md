@@ -4,7 +4,7 @@ I build and run a self-hosted AI server: open large language models, image gener
 
 What I focus on:
 
-- **Speed I can measure.** Every tuning change is an A/B test against a baseline, one change at a time, kept or reverted on the numbers. For example, speculative decoding took Qwen3.8-27B on the RTX 8000 from 20.6 to 68.4 tokens/s decode (geometric mean of four workloads), and the Arc B70 serves the same model at about 60 tokens/s with a 131K-token context through vLLM on Intel XPU.
+- **Speed I can measure.** Every tuning change is an A/B test against a baseline, one change at a time, kept or reverted on the numbers. For example, speculative decoding took Qwen3.8-27B on the RTX 8000 from 20.6 to 68.4 tokens/s decode (geometric mean of four workloads), and the Arc B70 served the same model at about 60 tokens/s with a 131K-token context through vLLM on Intel XPU.
 - **Changes I can undo.** Configuration goes through validated, backed-up steps with automatic rollback. Upgrades take a snapshot first and roll back on their own if a health check fails.
 - **Recipes someone else can follow.** Exact versions, commands, flags, measured results and the gotchas.
 
