@@ -1,5 +1,13 @@
 # treebird331
 
+**Local LLM inference on my own hardware, measured and reproducible.**
+
+## Highlights
+
+- **142 tok/s on a 2018 GPU:** Qwen4-35B-A3B on a Quadro RTX 8000, 1.82x faster decode with n-gram + MTP speculation, and a 304K-token context window verified for recall and images. [Recipe](https://github.com/treebird331/local-ai-cookbook/blob/main/quadro-rtx-8000/qwen4-35b-a3b-q5-llamacpp/README.md)
+- **Two GPU vendors:** llama.cpp on NVIDIA Turing and vLLM on Intel Arc Pro B70 (XPU), each with pinned, reproducible recipes. [local-ai-cookbook](https://github.com/treebird331/local-ai-cookbook)
+- **Every model on the same metrics:** decode, prefill, quality vs BF16, agent tasks and memory, compared side by side. [Comparison](https://github.com/treebird331/local-ai-cookbook/blob/main/comparisons/local-llm-comparison.md)
+
 I build and run a self-hosted AI server: open large language models, image generation, and the agent and automation tooling around them, all on one headless Linux machine with a hand-swapped GPU (NVIDIA Quadro RTX 8000 48 GB or Intel Arc Pro B70 32 GB).
 
 What I focus on:
